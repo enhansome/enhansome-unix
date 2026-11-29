@@ -60,7 +60,7 @@
             "open_issues": 23,
             "owner": "minoca",
             "repo": "os",
-            "stars": 2794,
+            "stars": 2793,
             "topics": []
           },
           "first_seen": "2026-08-28T21:11:29.606Z"
@@ -112,7 +112,7 @@
                     "open_issues": 256,
                     "owner": "jlevy",
                     "repo": "the-art-of-command-line",
-                    "stars": 162847,
+                    "stars": 162854,
                     "topics": [
                       "bash",
                       "documentation",
@@ -172,11 +172,11 @@
                     "id": 21938243,
                     "language": "Rust",
                     "license": "CC0-1.0",
-                    "last_commit": "2026-11-28T08:55:42Z",
-                    "open_issues": 11,
+                    "last_commit": "2026-11-29T13:12:36Z",
+                    "open_issues": 8,
                     "owner": "rust-unofficial",
                     "repo": "awesome-rust",
-                    "stars": 60885,
+                    "stars": 60916,
                     "topics": [
                       "awesome",
                       "rust"
@@ -197,10 +197,10 @@
                     "language": "Ruby",
                     "license": "CC0-1.0",
                     "last_commit": "2026-11-11T14:39:24Z",
-                    "open_issues": 27,
+                    "open_issues": 28,
                     "owner": "matteocrippa",
                     "repo": "awesome-swift",
-                    "stars": 26407,
+                    "stars": 26408,
                     "topics": [
                       "awesome",
                       "awesome-list",
@@ -235,7 +235,7 @@
                     "open_issues": 0,
                     "owner": "rigtorp",
                     "repo": "awesome-modern-cpp",
-                    "stars": 13198,
+                    "stars": 13200,
                     "topics": [
                       "cpp",
                       "cpp11",
@@ -263,7 +263,7 @@
                     "open_issues": 8,
                     "owner": "ctjhoa",
                     "repo": "rust-learning",
-                    "stars": 12296,
+                    "stars": 12298,
                     "topics": [
                       "blog-article",
                       "book",
@@ -293,7 +293,7 @@
                     "open_issues": 18,
                     "owner": "inputsh",
                     "repo": "awesome-c",
-                    "stars": 3863,
+                    "stars": 3864,
                     "topics": [
                       "awesome",
                       "awesome-list",
@@ -322,11 +322,11 @@
                     "id": 21289110,
                     "language": "Python",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-28T10:05:54Z",
-                    "open_issues": 17,
+                    "last_commit": "2026-11-28T23:04:26Z",
+                    "open_issues": 19,
                     "owner": "vinta",
                     "repo": "awesome-python",
-                    "stars": 337697,
+                    "stars": 337948,
                     "topics": [
                       "awesome",
                       "awesome-list",
@@ -354,7 +354,7 @@
                     "open_issues": 67,
                     "owner": "bayandin",
                     "repo": "awesome-awesomeness",
-                    "stars": 33811,
+                    "stars": 33814,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:11:29.606Z"
@@ -507,7 +507,7 @@
                 "open_issues": 275,
                 "owner": "kahun",
                 "repo": "awesome-sysadmin",
-                "stars": 24366,
+                "stars": 24363,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:11:29.606Z"
@@ -535,11 +535,11 @@
             "id": 63539055,
             "language": "Swift",
             "license": "CC0-1.0",
-            "last_commit": "2026-11-28T06:53:53Z",
-            "open_issues": 2507,
+            "last_commit": "2026-11-29T17:13:30Z",
+            "open_issues": 2534,
             "owner": "jaywcjlove",
             "repo": "awesome-mac",
-            "stars": 119753,
+            "stars": 119832,
             "topics": [
               "app",
               "apple",
@@ -581,7 +581,7 @@
             "open_issues": 0,
             "owner": "herrbischoff",
             "repo": "awesome-macos-command-line",
-            "stars": 31140,
+            "stars": 31146,
             "topics": [
               "awesome",
               "awesome-list",
@@ -648,7 +648,7 @@
             "open_issues": 3,
             "owner": "ligurio",
             "repo": "awesome-openbsd",
-            "stars": 489,
+            "stars": 490,
             "topics": [
               "hosting",
               "jobs",
@@ -742,7 +742,7 @@
             "open_issues": 0,
             "owner": "luong-komorebi",
             "repo": "Awesome-Linux-Software",
-            "stars": 25672,
+            "stars": 25674,
             "topics": [
               "applications",
               "awesome-list",
@@ -808,7 +808,7 @@
             "language": "Shell",
             "license": "NOASSERTION",
             "last_commit": "2025-12-09T22:54:44Z",
-            "open_issues": 63,
+            "open_issues": 62,
             "owner": "FabioLolix",
             "repo": "LinuxTimeline",
             "stars": 2211,
@@ -827,7 +827,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T18:16:34.855Z",
+    "last_updated": "2026-11-29T18:43:56.384Z",
     "original_repository_info": {
       "archived": false,
       "description": "All the UNIX and UNIX-Like: Linux, BSD, macOS, Illumos, 9front, and more.",
