@@ -112,7 +112,7 @@
                     "open_issues": 256,
                     "owner": "jlevy",
                     "repo": "the-art-of-command-line",
-                    "stars": 162854,
+                    "stars": 162865,
                     "topics": [
                       "bash",
                       "documentation",
@@ -172,11 +172,11 @@
                     "id": 21938243,
                     "language": "Rust",
                     "license": "CC0-1.0",
-                    "last_commit": "2026-11-29T13:12:36Z",
-                    "open_issues": 8,
+                    "last_commit": "2026-11-30T16:03:53Z",
+                    "open_issues": 10,
                     "owner": "rust-unofficial",
                     "repo": "awesome-rust",
-                    "stars": 60916,
+                    "stars": 60952,
                     "topics": [
                       "awesome",
                       "rust"
@@ -197,10 +197,10 @@
                     "language": "Ruby",
                     "license": "CC0-1.0",
                     "last_commit": "2026-11-11T14:39:24Z",
-                    "open_issues": 28,
+                    "open_issues": 29,
                     "owner": "matteocrippa",
                     "repo": "awesome-swift",
-                    "stars": 26408,
+                    "stars": 26407,
                     "topics": [
                       "awesome",
                       "awesome-list",
@@ -235,7 +235,7 @@
                     "open_issues": 0,
                     "owner": "rigtorp",
                     "repo": "awesome-modern-cpp",
-                    "stars": 13200,
+                    "stars": 13201,
                     "topics": [
                       "cpp",
                       "cpp11",
@@ -263,7 +263,7 @@
                     "open_issues": 8,
                     "owner": "ctjhoa",
                     "repo": "rust-learning",
-                    "stars": 12298,
+                    "stars": 12295,
                     "topics": [
                       "blog-article",
                       "book",
@@ -326,7 +326,7 @@
                     "open_issues": 19,
                     "owner": "vinta",
                     "repo": "awesome-python",
-                    "stars": 337948,
+                    "stars": 338196,
                     "topics": [
                       "awesome",
                       "awesome-list",
@@ -351,10 +351,10 @@
                     "language": "Ruby",
                     "license": null,
                     "last_commit": "2024-06-02T22:46:41Z",
-                    "open_issues": 67,
+                    "open_issues": 68,
                     "owner": "bayandin",
                     "repo": "awesome-awesomeness",
-                    "stars": 33814,
+                    "stars": 33818,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:11:29.606Z"
@@ -535,11 +535,11 @@
             "id": 63539055,
             "language": "Swift",
             "license": "CC0-1.0",
-            "last_commit": "2026-11-29T17:13:30Z",
-            "open_issues": 2534,
+            "last_commit": "2026-11-30T08:30:31Z",
+            "open_issues": 2564,
             "owner": "jaywcjlove",
             "repo": "awesome-mac",
-            "stars": 119832,
+            "stars": 119926,
             "topics": [
               "app",
               "apple",
@@ -581,7 +581,7 @@
             "open_issues": 0,
             "owner": "herrbischoff",
             "repo": "awesome-macos-command-line",
-            "stars": 31146,
+            "stars": 31148,
             "topics": [
               "awesome",
               "awesome-list",
@@ -782,7 +782,7 @@
             "open_issues": 33,
             "owner": "inputsh",
             "repo": "awesome-linux",
-            "stars": 5217,
+            "stars": 5218,
             "topics": [
               "awesome",
               "awesome-list",
@@ -827,7 +827,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T18:43:56.384Z",
+    "last_updated": "2026-11-30T23:26:46.792Z",
     "original_repository_info": {
       "archived": false,
       "description": "All the UNIX and UNIX-Like: Linux, BSD, macOS, Illumos, 9front, and more.",
@@ -839,7 +839,7 @@
       "open_issues": 4,
       "owner": "sirredbeard",
       "repo": "awesome-unix",
-      "stars": 1793,
+      "stars": 1791,
       "topics": [
         "awesome",
         "awesome-list",
